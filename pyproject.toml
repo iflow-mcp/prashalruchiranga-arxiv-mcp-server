@@ -1,5 +1,5 @@
 [project]
-name = "arxiv-mcp-server"
+name = "iflow-mcp_prashalruchiranga_arxiv-mcp-server"
 version = "0.1.0"
 description = "MCP server for accesing arXiv API"
 readme = "README.md"
@@ -14,3 +14,6 @@ dependencies = [
     "mcp[cli]>=1.6.0",
     "pymupdf>=1.25.5",
 ]
+
+[project.scripts]
+arxiv-mcp-server = "arxiv_server:main"
